@@ -375,3 +375,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+
+## Note: The actual agent logic (fetching the JD, reading files, drafting CV,
